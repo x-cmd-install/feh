@@ -14,13 +14,13 @@ x install feh
 
 ## 代码洞察
 
-合计: **13,843** 行代码（覆盖前 5 种语言、共 **61** 个文件）。
+合计: **15,766** 行代码（覆盖前 5 种语言、共 **64** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 11,908 | 1,521 | 1,889 | 27 |
-| CHeader | 1,341 | 704 | 259 | 24 |
-| Makefile | 290 | 13 | 68 | 5 |
+| C | 13,738 | 1,568 | 2,052 | 29 |
+| CHeader | 1,402 | 728 | 263 | 25 |
+| Makefile | 322 | 13 | 75 | 5 |
 | Perl | 178 | 9 | 27 | 4 |
 | Svg | 97 | 9 | 1 | 1 |
 
@@ -30,9 +30,9 @@ x install feh
 
 评分最低的几项:
 
-- **Code-Review** (1/10) — Found 4/29 approved changesets -- score normalized to 1
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Code-Review** (1/10) — Found 5/30 approved changesets -- score normalized to 1
 
 ## 源代码
 
@@ -42,22 +42,22 @@ x install feh
 
 ## 流行度
 
-- **Star**: 1,931 · **Fork**: 180 · **开放 issue**: 624 · **贡献者**: 71
+- **Star**: 1,933 · **Fork**: 181 · **开放 issue**: 624 · **贡献者**: 72
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 134 · **开放 PR**: 32 · **已关闭 issue**: 399 · **开放 issue**: 225 · **提交数**: 1673
+- **发布数**: 0 · **已合并 PR**: 135 · **开放 PR**: 31 · **已关闭 issue**: 401 · **开放 issue**: 223 · **提交数**: 1677
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 0 | 0 | 6 | 1 | 1 | 0 |
-| 360d | 2025-12-11 | 0 | 6 | 9 | 9 | 5 | 0 |
-| last720d | 2024-12-16 | 0 | 7 | 17 | 20 | 12 | 69 |
+| 30d | 2026-11-08 | 0 | 0 | 1 | 0 | 0 | 2 |
+| last60d | 2026-10-09 | 0 | 1 | 2 | 0 | 0 | 3 |
+| 90d | 2026-09-09 | 0 | 1 | 2 | 0 | 0 | 4 |
+| last180d | 2026-06-11 | 0 | 1 | 5 | 1 | 1 | 20 |
+| 360d | 2025-12-13 | 0 | 7 | 8 | 10 | 4 | 49 |
+| last720d | 2024-12-18 | 0 | 8 | 16 | 21 | 11 | 73 |
 
 ## 改进这些数据
 
@@ -68,4 +68,4 @@ feh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:03:22Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T12:55:49Z._
