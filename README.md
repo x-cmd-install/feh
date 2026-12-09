@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,933 · **Forks**: 181 · **Open issues**: 624 · **Contributors**: 72
+- **Stars**: 1,933 · **Forks**: 181 · **Open issues**: 625 · **Contributors**: 72
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 135 · **Open PRs**: 31 · **Closed issues**: 401 · **Open issues**: 223 · **Commits**: 1677
+- **Releases**: 0 · **Merged PRs**: 135 · **Open PRs**: 31 · **Closed issues**: 401 · **Open issues**: 224 · **Commits**: 1677
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 1 | 0 | 0 | 2 |
-| last60d | 2026-10-09 | 0 | 1 | 2 | 0 | 0 | 3 |
-| 90d | 2026-09-09 | 0 | 1 | 2 | 0 | 0 | 4 |
-| last180d | 2026-06-11 | 0 | 1 | 5 | 1 | 1 | 20 |
-| 360d | 2025-12-13 | 0 | 7 | 8 | 10 | 4 | 49 |
-| last720d | 2024-12-18 | 0 | 8 | 16 | 21 | 11 | 73 |
+| 30d | 2026-11-09 | 0 | 0 | 1 | 0 | 1 | 2 |
+| last60d | 2026-10-10 | 0 | 1 | 2 | 0 | 1 | 3 |
+| 90d | 2026-09-10 | 0 | 1 | 2 | 0 | 1 | 4 |
+| last180d | 2026-06-12 | 0 | 1 | 5 | 1 | 2 | 20 |
+| 360d | 2025-12-14 | 0 | 7 | 8 | 10 | 5 | 49 |
+| last720d | 2024-12-19 | 0 | 8 | 13 | 21 | 12 | 73 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for feh lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:55:49Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:38:05Z._
