@@ -31,8 +31,8 @@ Overall score: **3.3 / 10**
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Code-Review** (1/10) — Found 5/30 approved changesets -- score normalized to 1
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 135 · **Open PRs**: 31 · **Closed issues**: 402 · **Open issues**: 224 · **Commits**: 1677
+- **Releases**: 0 · **Merged PRs**: 135 · **Open PRs**: 30 · **Closed issues**: 402 · **Open issues**: 224 · **Commits**: 1677
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 1 | 0 | 2 | 2 |
-| last60d | 2026-10-14 | 0 | 1 | 2 | 0 | 2 | 3 |
-| 90d | 2026-09-14 | 0 | 1 | 2 | 0 | 2 | 3 |
-| last180d | 2026-06-16 | 0 | 1 | 5 | 1 | 3 | 20 |
-| 360d | 2025-12-18 | 0 | 7 | 8 | 10 | 6 | 49 |
-| last720d | 2024-12-23 | 0 | 8 | 12 | 21 | 12 | 73 |
+| 30d | 2026-11-14 | 0 | 0 | 1 | 0 | 2 | 2 |
+| last60d | 2026-10-15 | 0 | 1 | 2 | 0 | 2 | 3 |
+| 90d | 2026-09-15 | 0 | 1 | 2 | 0 | 2 | 3 |
+| last180d | 2026-06-17 | 0 | 1 | 5 | 1 | 3 | 20 |
+| 360d | 2025-12-19 | 0 | 7 | 7 | 10 | 6 | 49 |
+| last720d | 2024-12-24 | 0 | 8 | 10 | 21 | 12 | 73 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for feh lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:41:28Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:13:38Z._

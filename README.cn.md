@@ -31,8 +31,8 @@ x install feh
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Code-Review** (1/10) — Found 5/30 approved changesets -- score normalized to 1
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
 
@@ -46,18 +46,18 @@ x install feh
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 135 · **开放 PR**: 31 · **已关闭 issue**: 402 · **开放 issue**: 224 · **提交数**: 1677
+- **发布数**: 0 · **已合并 PR**: 135 · **开放 PR**: 30 · **已关闭 issue**: 402 · **开放 issue**: 224 · **提交数**: 1677
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 1 | 0 | 2 | 2 |
-| last60d | 2026-10-14 | 0 | 1 | 2 | 0 | 2 | 3 |
-| 90d | 2026-09-14 | 0 | 1 | 2 | 0 | 2 | 3 |
-| last180d | 2026-06-16 | 0 | 1 | 5 | 1 | 3 | 20 |
-| 360d | 2025-12-18 | 0 | 7 | 8 | 10 | 6 | 49 |
-| last720d | 2024-12-23 | 0 | 8 | 12 | 21 | 12 | 73 |
+| 30d | 2026-11-14 | 0 | 0 | 1 | 0 | 2 | 2 |
+| last60d | 2026-10-15 | 0 | 1 | 2 | 0 | 2 | 3 |
+| 90d | 2026-09-15 | 0 | 1 | 2 | 0 | 2 | 3 |
+| last180d | 2026-06-17 | 0 | 1 | 5 | 1 | 3 | 20 |
+| 360d | 2025-12-19 | 0 | 7 | 7 | 10 | 6 | 49 |
+| last720d | 2024-12-24 | 0 | 8 | 10 | 21 | 12 | 73 |
 
 ## 改进这些数据
 
@@ -68,4 +68,4 @@ feh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T14:41:29Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T16:13:39Z._
