@@ -52,31 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 1 | 1 | 0 | 2 | 3 |
-| last60d | 2026-10-28 | 0 | 1 | 2 | 0 | 2 | 4 |
-| 90d | 2026-09-28 | 0 | 2 | 2 | 0 | 2 | 4 |
-| last180d | 2026-06-30 | 0 | 2 | 3 | 1 | 3 | 21 |
-| 360d | 2026-01-01 | 0 | 8 | 7 | 9 | 6 | 49 |
-| last720d | 2025-01-06 | 0 | 9 | 10 | 21 | 11 | 74 |
-
-## Distribution status
-
-Reported by **197** distros on [repology.org](https://repology.org/project/feh). **42** are ✅ on the latest upstream release, **81** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.13.1` | ✅ latest |
-| Debian 14 | `3.13.1` | ✅ latest |
-| Debian 13 | `3.10.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.11.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.10.1` | ⚠️ outdated |
-| Arch | `3.13.1` | ✅ latest |
-| Homebrew | `3.13.1` | ✅ latest |
-| Fedora rawhide | `3.13.1` | ✅ latest |
-| Nix unstable | `3.13.1` | ✅ latest |
-| Void | `3.13.1` | ✅ latest |
-| Alpine edge | `3.13.1` | ✅ latest |
-| openSUSE Tumbleweed | `3.13.1` | ✅ latest |
+| 30d | 2026-11-28 | 0 | 1 | 1 | 0 | 2 | 3 |
+| last60d | 2026-10-29 | 0 | 1 | 2 | 0 | 2 | 3 |
+| 90d | 2026-09-29 | 0 | 2 | 2 | 0 | 2 | 4 |
+| last180d | 2026-07-01 | 0 | 2 | 3 | 1 | 3 | 21 |
+| 360d | 2026-01-02 | 0 | 8 | 7 | 9 | 6 | 49 |
+| last720d | 2025-01-07 | 0 | 9 | 10 | 21 | 11 | 74 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for feh lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:13:39Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:08:48Z._
