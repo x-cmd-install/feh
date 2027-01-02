@@ -42,7 +42,7 @@ x install feh
 
 ## 流行度
 
-- **Star**: 1,936 · **Fork**: 183 · **开放 issue**: 627 · **贡献者**: 73
+- **Star**: 1,935 · **Fork**: 183 · **开放 issue**: 627 · **贡献者**: 73
 
 ## 累计统计
 
@@ -52,31 +52,12 @@ x install feh
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 1 | 0 | 0 | 3 | 6 |
-| last60d | 2026-11-02 | 0 | 1 | 1 | 0 | 3 | 6 |
-| 90d | 2026-10-03 | 0 | 2 | 2 | 0 | 3 | 7 |
-| last180d | 2026-07-05 | 0 | 2 | 3 | 1 | 4 | 24 |
-| 360d | 2026-01-06 | 0 | 8 | 7 | 9 | 7 | 52 |
-| last720d | 2025-01-11 | 0 | 9 | 10 | 21 | 12 | 77 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/feh) 上共有 **198** 个发行版报告此项目。**15** 个 ✅ 已是最新上游版本，**108** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `3.13.1` | 🪦 legacy |
-| Debian 14 | `3.13.1` | ⚠️ outdated |
-| Debian 13 | `3.10.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.11.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.10.1` | ⚠️ outdated |
-| Arch | `3.14` | ✅ latest |
-| Homebrew | `3.14` | ✅ latest |
-| Fedora rawhide | `3.13.1` | ⚠️ outdated |
-| Nix unstable | `3.13.1` | ⚠️ outdated |
-| Void | `3.13.1` | ⚠️ outdated |
-| Alpine edge | `3.13.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.13.1` | ⚠️ outdated |
+| 30d | 2026-12-03 | 0 | 1 | 0 | 0 | 3 | 6 |
+| last60d | 2026-11-03 | 0 | 1 | 1 | 0 | 3 | 6 |
+| 90d | 2026-10-04 | 0 | 2 | 2 | 0 | 3 | 7 |
+| last180d | 2026-07-06 | 0 | 2 | 3 | 1 | 4 | 24 |
+| 360d | 2026-01-07 | 0 | 8 | 7 | 9 | 7 | 52 |
+| last720d | 2025-01-12 | 0 | 9 | 10 | 21 | 12 | 77 |
 
 ## 改进这些数据
 
@@ -87,4 +68,4 @@ feh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:24:28Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T06:55:30Z._

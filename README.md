@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,936 · **Forks**: 183 · **Open issues**: 627 · **Contributors**: 73
+- **Stars**: 1,935 · **Forks**: 183 · **Open issues**: 627 · **Contributors**: 73
 
 ## Totals (cumulative)
 
@@ -52,31 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 1 | 0 | 0 | 3 | 6 |
-| last60d | 2026-11-02 | 0 | 1 | 1 | 0 | 3 | 6 |
-| 90d | 2026-10-03 | 0 | 2 | 2 | 0 | 3 | 7 |
-| last180d | 2026-07-05 | 0 | 2 | 3 | 1 | 4 | 24 |
-| 360d | 2026-01-06 | 0 | 8 | 7 | 9 | 7 | 52 |
-| last720d | 2025-01-11 | 0 | 9 | 10 | 21 | 12 | 77 |
-
-## Distribution status
-
-Reported by **198** distros on [repology.org](https://repology.org/project/feh). **15** are ✅ on the latest upstream release, **108** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.13.1` | 🪦 legacy |
-| Debian 14 | `3.13.1` | ⚠️ outdated |
-| Debian 13 | `3.10.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.11.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.10.1` | ⚠️ outdated |
-| Arch | `3.14` | ✅ latest |
-| Homebrew | `3.14` | ✅ latest |
-| Fedora rawhide | `3.13.1` | ⚠️ outdated |
-| Nix unstable | `3.13.1` | ⚠️ outdated |
-| Void | `3.13.1` | ⚠️ outdated |
-| Alpine edge | `3.13.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.13.1` | ⚠️ outdated |
+| 30d | 2026-12-03 | 0 | 1 | 0 | 0 | 3 | 6 |
+| last60d | 2026-11-03 | 0 | 1 | 1 | 0 | 3 | 6 |
+| 90d | 2026-10-04 | 0 | 2 | 2 | 0 | 3 | 7 |
+| last180d | 2026-07-06 | 0 | 2 | 3 | 1 | 4 | 24 |
+| 360d | 2026-01-07 | 0 | 8 | 7 | 9 | 7 | 52 |
+| last720d | 2025-01-12 | 0 | 9 | 10 | 21 | 12 | 77 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for feh lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:24:27Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:55:30Z._
